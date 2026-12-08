@@ -316,7 +316,7 @@ class Section_Pressure_Drop:
             f_p = f_p_star * v_s / v_g
             
             # P_g: This section of code contains pressure drop calculations due to the conveying of gas alone.                
-            P_g = f_g * rho_g / 2. * v_g ** 2. / D * L
+            P_g = f_g * rho_g / 2. * v_g ** 2. / D * R_B
             
             # P_s: This section of code contains excess pressure drop calculations due to the presence of solids.
             P_s = f_p / 4. * ((1. - alpha) * rho_s * A_c) / 2. * (S * v_s) / v_g * v_s ** 2.
